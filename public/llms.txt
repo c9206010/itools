@@ -2,7 +2,7 @@
 
 > 輪盤抽籤、倒數計時、文字處理、符號表情、編碼轉換、單位換算、圖片壓縮——全部免安裝、免註冊，資料只留在你的瀏覽器。
 
-順手工具箱（https://tools.luka-life.com）收錄 87 個免費線上小工具，分成 12 個分類。
+順手工具箱（https://tools.luka-life.com）收錄 88 個免費線上小工具，分成 12 個分類。
 
 ## 這個站的特點
 
@@ -152,6 +152,7 @@ IG、FB、Threads 貼文排版
 - [資遣費計算](https://tools.luka-life.com/t/severance)：新舊制年資分開算應領金額
 - [電費計算](https://tools.luka-life.com/t/electricity)：台電累進電價，夏月非夏月分開算
 - [股票手續費計算](https://tools.luka-life.com/t/stock-fee)：手續費、證交稅與損益兩平價
+- [PayPal 手續費計算](https://tools.luka-life.com/t/paypal-fee)：扣完實收多少、要收多少一次算
 - [統一編號驗證](https://tools.luka-life.com/t/tax-id)：檢查公司統編格式是否正確
 - [牌照稅燃料費試算](https://tools.luka-life.com/t/car-tax)：按排氣量算車稅，附級距懸崖提醒
 - [二代健保補充保費](https://tools.luka-life.com/t/nhi-supplement)：股利租金兼職獎金要扣多少
@@ -167,4 +168,4 @@ IG、FB、Threads 貼文排版
 
 ---
 
-最後更新：2026-10-25
+最後更新：2026-12-10

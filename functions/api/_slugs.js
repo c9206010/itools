@@ -52,6 +52,7 @@ export const SLUGS = new Set([
   "packing",
   "passport",
   "password",
+  "paypal-fee",
   "pdf-merge",
   "pdf-organize",
   "pdf-split",

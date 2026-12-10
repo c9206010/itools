@@ -270,6 +270,8 @@ const TOOLS = [
     desc: '台電累進電價，夏月非夏月分開算', kw: '電費 台電 度數 夏月 累進 冷氣' },
   { slug: 'stock-fee', cat: 'tw', icon: '📈', name: '股票手續費計算',
     desc: '手續費、證交稅與損益兩平價', kw: '股票 手續費 證交稅 台股 損益 折扣' },
+  { slug: 'paypal-fee', cat: 'tw', icon: '💳', name: 'PayPal 手續費計算',
+    desc: '扣完實收多少、要收多少一次算', kw: 'paypal 手續費 跨國 收款 費率 4.4% 接案 外貿 反推 報價 美金' },
   { slug: 'tax-id', cat: 'tw', icon: '🏢', name: '統一編號驗證',
     desc: '檢查公司統編格式是否正確', kw: '統編 統一編號 公司行號 驗證 檢查碼' },
   { slug: 'car-tax', cat: 'tw', icon: '🚗', name: '牌照稅燃料費試算',
